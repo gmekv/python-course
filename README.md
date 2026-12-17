@@ -4,11 +4,13 @@ My homework for the Python course, organized by week.
 
 ## Week 3: Strings and user input
 
-- `01_string_operations.py`: length, slicing, replace, upper and lower case
-- `02_my_profile.py`: asks for your details and prints a profile
+`homework.py` has both exercises:
 
-Run an exercise:
+1. Length, slicing, replace, upper and lower case
+2. Asks for your details and prints a profile
+
+Run it:
 
 ```
-python3 week-03/01_string_operations.py
+python3 week-03/homework.py
 ```

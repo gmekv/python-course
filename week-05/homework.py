@@ -2,6 +2,7 @@ PRICE = 50
 VALID_BILLS = ["5", "10", "20"]
 
 
+# პირველი
 def factorial(number):
     result = 1
     for i in range(1, number + 1):
@@ -9,6 +10,7 @@ def factorial(number):
     return result
 
 
+# მეორე
 def multiplication_table():
     lines = []
     for i in range(1, 10):
@@ -17,12 +19,14 @@ def multiplication_table():
     return lines
 
 
+# მესამე
 def insert_bill(remaining, bill):
     if bill > remaining:
         return 0, bill - remaining
     return remaining - bill, 0
 
 
+# პირველი
 def run_factorial():
     number = int(input("Enter a number: "))
 
@@ -32,11 +36,13 @@ def run_factorial():
         print(f"Factorial of {number} is {factorial(number)}")
 
 
+# მეორე
 def run_multiplication_table():
     for line in multiplication_table():
         print(line)
 
 
+# მესამე
 def run_payment_machine():
     remaining = PRICE
     change = 0
